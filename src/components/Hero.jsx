@@ -46,8 +46,11 @@ export default function Hero() {
                 View My Work <ArrowRight size={18} />
               </a>
               <a 
-                href="/resume.pdf" 
+                href="./resume.pdf" 
                 target="_blank"
+                rel="noopener noreferrer"
+                download
+                aria-label="Download resume"
                 className="w-full sm:w-auto px-8 py-3.5 rounded-full bg-surface border border-white/10 hover:border-white/20 hover:bg-white/5 text-white font-medium flex items-center justify-center gap-2 transition-all"
               >
                 Download Resume <FileText size={18} />
